@@ -1,0 +1,187 @@
+
+.category-page {
+  width: min(1400px, 92%);
+  margin: 0 auto;
+  padding: 35px 0 70px;
+}
+
+.category-page-heading {
+  margin-bottom: 28px;
+}
+
+.category-back {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.category-page-heading p {
+  margin: 0 0 7px;
+  color: #888;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.category-page-heading h1 {
+  margin: 0 0 8px;
+  font-size: clamp(27px, 4vw, 42px);
+}
+
+.category-page-heading span {
+  color: #888;
+  font-size: 13px;
+}
+
+.category-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.category-product-card {
+  min-width: 0;
+}
+
+.category-product-image {
+  position: relative;
+  overflow: hidden;
+  background: #f5f3f0;
+  aspect-ratio: 3 / 4;
+}
+
+.category-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.category-product-image:hover img {
+  transform: scale(1.04);
+}
+
+.category-wishlist-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 37px;
+  height: 37px;
+  border: 0;
+  border-radius: 50%;
+  background: white;
+  color: #222;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.category-discount {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 6px 9px;
+  color: white;
+  background: #a22d2d;
+  font-size: 11px;
+}
+
+.category-product-info {
+  padding: 12px 2px;
+}
+
+.category-product-info > p {
+  margin: 0 0 6px;
+  color: #888;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.category-product-info > a {
+  text-decoration: none;
+  color: #222;
+}
+
+.category-product-info h3 {
+  margin: 0 0 9px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.category-product-price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.category-product-price strong {
+  font-size: 15px;
+}
+
+.category-product-price del {
+  color: #999;
+  font-size: 12px;
+}
+
+.category-view-button {
+  display: block;
+  padding: 11px;
+  border: 1px solid #222;
+  color: #222 !important;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: 0.25s;
+}
+
+.category-view-button:hover {
+  color: white !important;
+  background: #222;
+}
+
+.category-no-products,
+.category-empty {
+  padding: 65px 15px;
+  text-align: center;
+}
+
+.category-no-products p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.category-no-products a,
+.category-empty a {
+  color: #222;
+}
+
+@media (max-width: 900px) {
+  .category-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .category-page {
+    width: 94%;
+    padding-top: 25px;
+  }
+
+  .category-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .category-product-info h3 {
+    font-size: 13px;
+  }
+
+  .category-view-button {
+    padding: 9px 5px;
+    font-size: 10px;
+  }
+}
